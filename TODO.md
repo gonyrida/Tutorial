@@ -1,0 +1,6 @@
+- [x] Update ChatbotButton.tsx to fix drag functionality for mobile and tablet
+  - [x] Change position state to represent left and top coordinates
+  - [x] Update default position calculation for bottom-right placement
+  - [x] Modify style properties to use left and top instead of right and bottom
+  - [x] Correct handleMove logic to properly calculate new positions during drag
+  - [x] Ensure bounds checking keeps button within viewport

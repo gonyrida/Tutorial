@@ -1,0 +1,42 @@
+{
+  "name": "tutorialassistance",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "npm run dev --workspace=frontend",
+    "dev:frontend": "npm run dev --workspace=frontend",
+    "dev:backend": "npm run server --workspace=backend",
+    "server": "npm run server --workspace=backend",
+    "build": "npm run build --workspace=frontend",
+    "build:frontend": "npm run build --workspace=frontend",
+    "install:all": "npm install && npm install --workspace=frontend && npm install --workspace=backend",
+    "test": "npm run test --workspace=backend",
+    "test:contact": "npm run test:contact --workspace=backend",
+    "test:frontend": "npm run test:frontend --workspace=backend",
+    "lint": "npm run lint --workspace=frontend",
+    "commitlint": "commitlint --edit",
+    "prepare": "husky"
+  },
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "devDependencies": {
+    "@commitlint/cli": "^20.1.0",
+    "@commitlint/config-conventional": "^20.0.0",
+    "husky": "^9.1.7"
+  },
+  "description": "Tutorial Assistance - Full Stack Application",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gonyrida/tutorialassistance.git"
+  },
+  "keywords": ["tutorial", "assistance", "ai", "frontend", "backend"],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/gonyrida/tutorialassistance/issues"
+  },
+  "homepage": "https://github.com/gonyrida/tutorialassistance#readme"
+}

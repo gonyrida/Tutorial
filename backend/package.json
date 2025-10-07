@@ -1,0 +1,29 @@
+{
+  "name": "tutorialassistance-backend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "server": "node supabase/functions/chat/index.js",
+    "dev": "node supabase/functions/chat/index.js",
+    "test": "node test_chat.js",
+    "test:contact": "node test-contact-form.js",
+    "test:frontend": "node test-frontend.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {},
+  "description": "Backend server for Tutorial Assistance",
+  "main": "supabase/functions/chat/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gonyrida/tutorialassistance.git"
+  },
+  "keywords": ["backend", "api", "express", "supabase"],
+  "author": "",
+  "license": "ISC"
+}
